@@ -11,10 +11,6 @@ export default {
 
   onBrokenLinks: 'throw',
 
-  markdown: {
-    format: 'detect',
-  },
-
   i18n: {
     defaultLocale: 'en',
     locales: ['en'],
