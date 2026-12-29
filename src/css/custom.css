@@ -1,0 +1,58 @@
+
+/**
+ * PRISM Documentation
+ * Visual identity for all PRISM theme editions.
+ */
+
+:root {
+  --ifm-color-primary: #9276A8;
+  --ifm-color-primary-dark: #806493;
+  --ifm-color-primary-darker: #755b87;
+  --ifm-color-primary-darkest: #60496f;
+  --ifm-color-primary-light: #a38bb6;
+  --ifm-color-primary-lighter: #b19cc1;
+  --ifm-color-primary-lightest: #c9bad3;
+
+  --ifm-background-color: #F5F1EA;
+  --ifm-font-color-base: #29262B;
+  --ifm-heading-color: #29262B;
+  --ifm-font-family-base: Arial, sans-serif;
+  --ifm-navbar-background-color: #F5F1EA;
+  --ifm-footer-background-color: #29262B;
+  --ifm-code-font-size: 95%;
+}
+
+html[data-theme='dark'] {
+  --ifm-background-color: #29262B;
+  --ifm-font-color-base: #F5F1EA;
+  --ifm-heading-color: #F5F1EA;
+  --ifm-navbar-background-color: #29262B;
+}
+
+.hero {
+  background-color: #F5F1EA;
+  color: #29262B;
+}
+
+.hero__title {
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.hero__subtitle {
+  color: #514B48;
+}
+
+.button--primary {
+  background-color: #9276A8;
+  border-color: #9276A8;
+}
+
+.button--primary:hover {
+  background-color: #755B87;
+  border-color: #755B87;
+}
+
+.footer {
+  background-color: #29262B;
+}
