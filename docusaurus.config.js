@@ -2,7 +2,6 @@
 export default {
   title: 'PRISM Documentation',
   tagline: 'Official documentation for PRISM Shopify themes',
-  favicon: 'img/favicon.ico',
 
   url: 'https://heypa-studio.github.io',
   baseUrl: '/prism-docs/',
