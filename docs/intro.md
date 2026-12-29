@@ -2,6 +2,7 @@
 ---
 title: Welcome to PRISM
 description: Official documentation for PRISM Shopify themes.
+slug: /
 ---
 
 # Welcome to PRISM
