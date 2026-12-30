@@ -1,10 +1,3 @@
-
----
-title: Welcome to PRISM
-description: Official documentation for PRISM Shopify themes.
-slug: /
----
-
 # Welcome to PRISM
 
 **Creative themes. Individual expression. Endless possibilities.**
