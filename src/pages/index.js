@@ -19,7 +19,7 @@ export default function Home() {
             </p>
             <Link
               className="button button--primary button--lg"
-              to="/docs/intro"
+              to="/docs"
             >
               Explore documentation
             </Link>
